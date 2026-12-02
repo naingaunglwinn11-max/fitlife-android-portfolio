@@ -41,6 +41,10 @@ Android Studio can configure the SDK path locally. The public source includes th
 
 <p><img src="docs/screenshots/onboarding.png" alt="FitLife onboarding on the verification emulator" width="260"></p>
 
-The sanitized edition preserves Kotlin application logic and layouts. It replaces archived workout raster imagery and launcher artwork with newly drawn local vectors and excludes the report, video and private history. After those changes, an offline Gradle build passed all ten tests and produced an APK. The APK installed and opened its onboarding screen on the disposable API 35 emulator. The screenshot is from that edition.
+The sanitized edition preserves Kotlin application logic and layouts. It replaces archived workout raster imagery and launcher artwork with newly drawn local vectors. The historical video and private repository history are excluded. After those changes, an offline Gradle build passed all ten tests and produced an APK. The APK installed and opened its onboarding screen on the disposable API 35 emulator. The screenshot is from that edition.
 
 ![FitLife architecture diagram](docs/architecture.png)
+
+## Academic report excerpts
+
+The [selected original report pages](docs/academic-report-excerpts.pdf) cover the user interface, workout creation, test strategy and evaluation. They describe an archived Firebase-based coursework snapshot. The linked public Android source uses Room and local account handling.
