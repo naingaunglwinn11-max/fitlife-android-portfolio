@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="fitlife_background">#F5F6FA</color>
+    <color name="fitlife_surface">#FFFFFFFF</color>
+    <color name="fitlife_surface_soft">#F7F8FC</color>
+    <color name="fitlife_border">#E7EAF1</color>
+    <color name="fitlife_input_border">#D9DEEA</color>
+    <color name="fitlife_primary">#6F49F6</color>
+    <color name="fitlife_primary_pressed">#5A32D6</color>
+    <color name="fitlife_text_primary">#111827</color>
+    <color name="fitlife_text_brand">#151927</color>
+    <color name="fitlife_text_secondary">#4B5563</color>
+    <color name="fitlife_text_muted">#626A7A</color>
+    <color name="fitlife_icon_muted">#8B92A3</color>
+</resources>

@@ -1,0 +1,14 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.FitLife" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/fitlife_primary</item>
+        <item name="colorPrimaryVariant">@color/fitlife_primary_pressed</item>
+        <item name="colorSecondary">@color/fitlife_primary</item>
+        <item name="android:colorAccent">@color/fitlife_primary</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/fitlife_surface</item>
+    </style>
+
+    <style name="Theme.FitLife" parent="Base.Theme.FitLife" />
+</resources>

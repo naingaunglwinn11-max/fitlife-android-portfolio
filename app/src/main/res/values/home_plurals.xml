@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="home_sessions_count">
+        <item quantity="one">%d planned</item>
+        <item quantity="other">%d planned</item>
+    </plurals>
+
+    <plurals name="home_custom_workouts_count">
+        <item quantity="one">%d custom</item>
+        <item quantity="other">%d custom</item>
+    </plurals>
+</resources>

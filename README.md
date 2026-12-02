@@ -25,6 +25,22 @@ The original Gradle wrapper pointed at a missing machine-local ZIP. The isolated
 
 The emulator check covered installation and startup. Sign-up, scheduled notifications, Room persistence across restarts, and full workout flows remain unverified on a device.
 
-## Portfolio scope
+## Build the published source
 
-This is a public technical case study. The original source, report, video, artwork and repository history remain private pending asset and coursework clearance.
+Use Android Studio or Java 21 with Android SDK 36 and Android Build Tools 35.0.0. Open the repository as a Gradle project, or run:
+
+```sh
+./gradlew testDebugUnitTest assembleDebug
+adb install app/build/outputs/apk/debug/app-debug.apk
+adb shell am start -n com.fitlife.fitlife/.MainActivity
+```
+
+Android Studio can configure the SDK path locally. The public source includes the Gradle wrapper, app resources and existing tests. It uses local account and Room storage. Use fictional information to try the prototype.
+
+## Public source and capture
+
+<p><img src="docs/screenshots/onboarding.png" alt="FitLife onboarding on the verification emulator" width="260"></p>
+
+The sanitized edition preserves Kotlin application logic and layouts. It replaces archived workout raster imagery and launcher artwork with newly drawn local vectors and excludes the report, video and private history. After those changes, an offline Gradle build passed all ten tests and produced an APK. The APK installed and opened its onboarding screen on the disposable API 35 emulator. The screenshot is from that edition.
+
+![FitLife architecture diagram](docs/architecture.png)

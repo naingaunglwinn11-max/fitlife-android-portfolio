@@ -1,0 +1,140 @@
+<resources>
+
+    <style name="PickerTheme" parent="Theme.AppCompat.Light">
+        <item name="android:textColorPrimary">#111111</item>
+        <item name="android:textColorSecondary">#A8A8A8</item>
+    </style>
+
+    <style name="FitLife_PageContainer">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_gravity">center_horizontal</item>
+        <item name="android:maxWidth">420dp</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:paddingStart">22dp</item>
+        <item name="android:paddingTop">36dp</item>
+        <item name="android:paddingEnd">22dp</item>
+    </style>
+
+    <style name="FitLife_BrandTitle">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginStart">8dp</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:textColor">@color/fitlife_text_brand</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="FitLife_ScreenTitle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">30dp</item>
+        <item name="android:textColor">@color/fitlife_text_primary</item>
+        <item name="android:textSize">31sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="FitLife_ScreenSubtitle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="android:textColor">@color/fitlife_text_secondary</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="FitLife_SetupCard" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/fitlife_surface</item>
+        <item name="cardCornerRadius">26dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/fitlife_border</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="FitLife_TextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxBackgroundColor">@color/fitlife_surface_soft</item>
+        <item name="boxCornerRadiusBottomEnd">16dp</item>
+        <item name="boxCornerRadiusBottomStart">16dp</item>
+        <item name="boxCornerRadiusTopEnd">16dp</item>
+        <item name="boxCornerRadiusTopStart">16dp</item>
+        <item name="boxStrokeColor">@color/fitlife_input_border</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+        <item name="errorEnabled">true</item>
+        <item name="hintEnabled">true</item>
+        <item name="hintTextColor">@color/fitlife_icon_muted</item>
+        <item name="endIconTint">@color/fitlife_icon_muted</item>
+    </style>
+
+    <style name="FitLife_TextInputEditText">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:paddingTop">18dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:textColor">@color/fitlife_text_primary</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="FitLife_PrimaryButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">54dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="backgroundTint">@color/fitlife_primary_pressed</item>
+        <item name="cornerRadius">18dp</item>
+        <item name="elevation">0dp</item>
+    </style>
+
+    <style name="FitLife_AppHeaderTitle">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginStart">8dp</item>
+        <item name="android:textColor">@color/fitlife_text_brand</item>
+        <item name="android:textSize">26sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="FitLife_Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/fitlife_surface</item>
+        <item name="cardCornerRadius">24dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/fitlife_border</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="FitLife_CardCompact" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/fitlife_surface</item>
+        <item name="cardCornerRadius">22dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/fitlife_border</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="FitLife_SectionTitle">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/fitlife_text_brand</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="FitLife_Label">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/fitlife_text_muted</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="FitLife_OutlinedButton" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/fitlife_primary</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="strokeColor">@color/fitlife_input_border</item>
+    </style>
+
+</resources>

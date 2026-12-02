@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_signin_canvas"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    tools:context=".WorkoutSessionActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="18dp"
+        android:paddingTop="18dp"
+        android:paddingEnd="18dp">
+
+        <ImageView
+            android:id="@+id/btnCloseSession"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:background="@drawable/bg_auth_icon_button"
+            android:clickable="true"
+            android:contentDescription="@string/back"
+            android:focusable="true"
+            android:padding="12dp"
+            android:src="@drawable/ic_arrow_back"
+            app:tint="@color/fitlife_text_primary" />
+
+        <TextView
+            android:id="@+id/txtSessionHeader"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_weight="1"
+            android:maxLines="1"
+            android:text="@string/workout_session_title"
+            android:textColor="@color/fitlife_text_primary"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:maxWidth="460dp"
+            android:orientation="vertical"
+            android:paddingStart="22dp"
+            android:paddingTop="20dp"
+            android:paddingEnd="22dp"
+            android:paddingBottom="24dp">
+
+            <TextView
+                android:id="@+id/txtWorkoutTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/fitlife_text_brand"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                tools:text="Abs Starter" />
+
+            <TextView
+                android:id="@+id/txtWorkoutMeta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:textColor="@color/fitlife_text_secondary"
+                android:textSize="14sp"
+                tools:text="Beginner • 12 min • Abs" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                app:cardBackgroundColor="@color/fitlife_surface"
+                app:cardCornerRadius="26dp"
+                app:cardElevation="0dp"
+                app:strokeColor="@color/fitlife_border"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/txtStepCounter"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:textColor="@color/fitlife_primary_pressed"
+                            android:textSize="13sp"
+                            android:textStyle="bold"
+                            tools:text="Exercise 1 of 6" />
+
+                        <TextView
+                            android:id="@+id/txtProgressPercent"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/fitlife_text_muted"
+                            android:textSize="13sp"
+                            android:textStyle="bold"
+                            tools:text="17%" />
+                    </LinearLayout>
+
+                    <ProgressBar
+                        android:id="@+id/progressSession"
+                        style="?android:attr/progressBarStyleHorizontal"
+                        android:layout_width="match_parent"
+                        android:layout_height="8dp"
+                        android:layout_marginTop="12dp"
+                        android:max="100"
+                        android:progress="0"
+                        android:progressTint="@color/fitlife_primary"
+                        android:progressBackgroundTint="#ECE7F8" />
+
+                    <TextView
+                        android:id="@+id/txtExerciseName"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="28dp"
+                        android:textColor="@color/fitlife_text_primary"
+                        android:textSize="28sp"
+                        android:textStyle="bold"
+                        tools:text="Forearm Plank" />
+
+                    <TextView
+                        android:id="@+id/txtExerciseMeta"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:background="@drawable/bg_main_eyebrow"
+                        android:paddingStart="14dp"
+                        android:paddingTop="8dp"
+                        android:paddingEnd="14dp"
+                        android:paddingBottom="8dp"
+                        android:textColor="@color/fitlife_primary_pressed"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        tools:text="3 x 30 sec" />
+
+                    <TextView
+                        android:id="@+id/txtExerciseInstruction"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="20dp"
+                        android:lineSpacingExtra="4dp"
+                        android:textColor="@color/fitlife_text_secondary"
+                        android:textSize="16sp"
+                        tools:text="Keep your body straight and brace your abs." />
+
+                    <TextView
+                        android:id="@+id/txtRestHint"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="22dp"
+                        android:background="@drawable/bg_pro_tip_panel"
+                        android:lineSpacingExtra="2dp"
+                        android:padding="14dp"
+                        android:textColor="@color/fitlife_text_secondary"
+                        android:textSize="13sp"
+                        tools:text="Rest: 30 sec between exercises" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnPreviousExercise"
+                    android:layout_width="0dp"
+                    android:layout_height="52dp"
+                    android:layout_weight="1"
+                    android:text="@string/workout_session_previous"
+                    android:textAllCaps="false"
+                    android:textColor="@color/fitlife_primary"
+                    android:textStyle="bold"
+                    app:backgroundTint="#EFEAFC"
+                    app:cornerRadius="17dp"
+                    app:elevation="0dp" />
+
+                <Space
+                    android:layout_width="12dp"
+                    android:layout_height="1dp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnNextExercise"
+                    android:layout_width="0dp"
+                    android:layout_height="52dp"
+                    android:layout_weight="1"
+                    android:text="@string/workout_session_next"
+                    android:textAllCaps="false"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    app:backgroundTint="@color/fitlife_primary"
+                    app:cornerRadius="17dp"
+                    app:elevation="0dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

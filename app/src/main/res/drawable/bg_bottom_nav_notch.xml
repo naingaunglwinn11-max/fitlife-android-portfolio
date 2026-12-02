@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="86dp"
+    android:viewportWidth="360"
+    android:viewportHeight="86">
+
+    <!-- soft shadow -->
+    <path
+        android:fillColor="#14000000"
+        android:pathData="M26,20
+                          C14,20 4,30 4,42
+                          L4,60
+                          C4,74 16,82 30,82
+                          L330,82
+                          C344,82 356,74 356,60
+                          L356,42
+                          C356,30 346,20 334,20
+                          L231,20
+                          C223,20 218,15 214,9
+                          C207,0 196,0 180,0
+                          C164,0 153,0 146,9
+                          C142,15 137,20 129,20
+                          L26,20Z" />
+
+    <!-- main white body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,18
+                          C12,18 2,28 2,40
+                          L2,58
+                          C2,72 14,80 28,80
+                          L332,80
+                          C346,80 358,72 358,58
+                          L358,40
+                          C358,28 348,18 336,18
+                          L234,18
+                          C223,18 216,12 211,5
+                          C205,-3 193,-3 180,-3
+                          C167,-3 155,-3 149,5
+                          C144,12 137,18 126,18
+                          L24,18Z" />
+
+    <!-- border -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="1.2"
+        android:strokeColor="#E9E9EF"
+        android:pathData="M24,18
+                          C12,18 2,28 2,40
+                          L2,58
+                          C2,72 14,80 28,80
+                          L332,80
+                          C346,80 358,72 358,58
+                          L358,40
+                          C358,28 348,18 336,18
+                          L234,18
+                          C223,18 216,12 211,5
+                          C205,-3 193,-3 180,-3
+                          C167,-3 155,-3 149,5
+                          C144,12 137,18 126,18
+                          L24,18Z" />
+</vector>
